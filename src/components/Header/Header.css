@@ -1,0 +1,10 @@
+.header {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 15px;
+}
+.header_link {
+
+    text-decoration: none;
+}

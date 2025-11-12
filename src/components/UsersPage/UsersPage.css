@@ -1,0 +1,9 @@
+.users_page {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.users_page_title {
+  text-align: center;
+}

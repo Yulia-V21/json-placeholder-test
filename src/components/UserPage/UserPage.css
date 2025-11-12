@@ -1,0 +1,32 @@
+.user_page {
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  margin: 15px;
+}
+.user_page_card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #310707;
+  padding: 15px 6px;
+  align-items: center;
+  gap: 16px;
+}
+.user_page_card h3,
+.user_page_card h4,
+.user_page_card p {
+  margin: 0px;
+}
+.user_page_card_img {
+  display: flex;
+  justify-content: center;
+}
+.user_page_card_img img {
+  width: 30%;
+}
+.user_page_card_info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}

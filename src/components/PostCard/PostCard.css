@@ -1,0 +1,25 @@
+.post_card {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  width: 20%;
+  box-shadow: 4px 4px 10px grey;
+  border-radius: 8px;
+  justify-content: space-between;
+  position: relative;
+}
+.post_card_title {
+  text-align: center;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+.post_card_text {
+  padding: 0 15px;
+}
+.post_card_id {
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+
+  
