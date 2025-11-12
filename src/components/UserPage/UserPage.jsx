@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import { fetchUserById } from "../../Services/Users";
 import userImage from "./user.png";
 import "./UserPage.css";
-
+// commit2
 const UserPage = () => {
   const { id } = useParams();
   const [userInfo, setUserInfo] = useState({});
