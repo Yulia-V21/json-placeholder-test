@@ -5,7 +5,7 @@ import PostCard from "../PostCard/PostCard";
 import SearchPost from "../SearchPost/SearchPost";
 import { setPost } from "../../Store/actions";
 import "./PostPage.css";
-// commit 1
+
 const PostPage = () => {
   const dispatch = useDispatch();
   const filteredPost = useSelector((state) => state.filteredPost);
@@ -37,3 +37,4 @@ const PostPage = () => {
   );
 };
 export default PostPage;
+// commit 1
